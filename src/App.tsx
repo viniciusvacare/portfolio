@@ -12,6 +12,9 @@ function App() {
     <ThemeProvider>
       <BrowserRouter>
         <div className="min-h-screen flex flex-col bg-white dark:bg-gray-950 transition-colors">
+          <div className="w-full bg-amber-400 dark:bg-amber-500 text-amber-900 dark:text-amber-950 text-center text-xs font-semibold py-1.5 tracking-widest uppercase">
+            🚧 Em Desenvolvimento
+          </div>
           <Header />
           <div className="flex-1">
             <Routes>
