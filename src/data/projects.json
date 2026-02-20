@@ -1,0 +1,37 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "E-commerce Platform",
+      "description": "Plataforma completa de e-commerce com carrinho de compras, pagamento integrado e painel administrativo. Desenvolvida com foco em performance e experiência do usuário.",
+      "technologies": ["Next.js", "TypeScript", "Stripe", "PostgreSQL"],
+      "image": "/images/projects/ecommerce.jpg",
+      "github": "https://github.com/seuusuario/ecommerce",
+      "demo": "https://ecommerce-demo.vercel.app",
+      "featured": true,
+      "date": "2024-01"
+    },
+    {
+      "id": "2",
+      "title": "Task Management App",
+      "description": "Aplicação de gerenciamento de tarefas com interface intuitiva, drag-and-drop e sincronização em tempo real.",
+      "technologies": ["React", "Firebase", "Tailwind CSS"],
+      "image": "/images/projects/taskapp.jpg",
+      "github": "https://github.com/seuusuario/taskapp",
+      "demo": "https://taskapp-demo.vercel.app",
+      "featured": true,
+      "date": "2023-11"
+    },
+    {
+      "id": "3",
+      "title": "Weather Dashboard",
+      "description": "Dashboard de clima com previsões detalhadas, gráficos interativos e suporte a múltiplas localidades.",
+      "technologies": ["Vue.js", "Chart.js", "OpenWeather API"],
+      "image": "/images/projects/weather.jpg",
+      "github": "https://github.com/seuusuario/weather",
+      "demo": null,
+      "featured": false,
+      "date": "2023-09"
+    }
+  ]
+}

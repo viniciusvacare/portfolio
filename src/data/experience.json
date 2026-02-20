@@ -1,0 +1,31 @@
+{
+  "experience": [
+    {
+      "id": "1",
+      "company": "Tech Company",
+      "position": "Desenvolvedor Full Stack",
+      "period": "Jan 2023 - Presente",
+      "current": true,
+      "description": "Desenvolvimento de aplicações web escaláveis e manutenção de sistemas legados",
+      "technologies": ["React", "Node.js", "PostgreSQL", "AWS"],
+      "achievements": [
+        "Desenvolveu sistema de autenticação que reduziu bugs em 40%",
+        "Implementou CI/CD reduzindo tempo de deploy em 60%",
+        "Liderou migração de monolito para microserviços"
+      ]
+    },
+    {
+      "id": "2",
+      "company": "Startup XYZ",
+      "position": "Desenvolvedor Frontend",
+      "period": "Jun 2022 - Dez 2022",
+      "current": false,
+      "description": "Desenvolvimento de interfaces responsivas e componentização de UI",
+      "technologies": ["React", "TypeScript", "Styled Components"],
+      "achievements": [
+        "Criou biblioteca de componentes reutilizáveis",
+        "Melhorou performance de carregamento em 50%"
+      ]
+    }
+  ]
+}

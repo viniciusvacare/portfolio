@@ -1,0 +1,28 @@
+{
+  "education": [
+    {
+      "id": "1",
+      "institution": "Universidade Federal",
+      "degree": "Bacharelado em Ciência da Computação",
+      "period": "2018 - 2022",
+      "status": "Concluído",
+      "description": "Foco em algoritmos, estruturas de dados e desenvolvimento de software"
+    },
+    {
+      "id": "2",
+      "institution": "Rocketseat",
+      "degree": "Ignite - Trilha React",
+      "period": "2023",
+      "status": "Concluído",
+      "description": "Especialização em desenvolvimento React e ecossistema JavaScript moderno"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer",
+      "issuer": "Amazon Web Services",
+      "date": "2024-01",
+      "credential": "ABC123XYZ"
+    }
+  ]
+}

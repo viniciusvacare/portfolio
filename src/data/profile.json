@@ -1,0 +1,15 @@
+{
+  "name": "Vinicius Vacare",
+  "title": "Software Developer",
+  "bio": "Desenvolvedor apaixonado por criar soluções elegantes e eficientes. Focado em desenvolvimento full stack com experiência em JavaScript, TypeScript e frameworks modernos.",
+  "location": "Brasil",
+  "email": "viniciusvacare.dev@gmail.com",
+  "phone": "+55 (00) 00000-0000",
+  "links": {
+    "github": "https://github.com/viniciusvacare",
+    "linkedin": "https://linkedin.com/in/vinicius-vacare",
+    "portfolio": "https://seuportfolio.vercel.app"
+  },
+  "avatar": "/images/avatar.jpg",
+  "featuredRepos": []
+}

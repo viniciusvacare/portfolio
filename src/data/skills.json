@@ -1,0 +1,16 @@
+{
+  "languages": [
+    { "name": "JavaScript", "level": "Avançado" },
+    { "name": "TypeScript", "level": "Avançado" },
+    { "name": "Python", "level": "Intermediário" },
+    { "name": "Java", "level": "Intermediário" }
+  ],
+  "frameworks": [
+    { "name": "React", "category": "Frontend" },
+    { "name": "Next.js", "category": "Frontend" },
+    { "name": "Node.js", "category": "Backend" },
+    { "name": "Express", "category": "Backend" }
+  ],
+  "tools": ["Git", "Docker", "VS Code", "Figma", "Postman"],
+  "databases": ["PostgreSQL", "MongoDB", "MySQL", "Redis"]
+}
