@@ -48,18 +48,11 @@ export default function Home() {
       {/* CTA Section */}
       <section className="py-20 bg-gradient-to-r from-primary-600 to-primary-700 dark:from-primary-800 dark:to-primary-900" aria-label="Chamada para contato">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold text-white mb-4">
-            Vamos trabalhar juntos?
-          </h2>
-          <p className="text-primary-100 dark:text-primary-200 text-lg mb-8 max-w-2xl mx-auto">
-            Estou sempre aberto a novas oportunidades e projetos interessantes.
-            Entre em contato e vamos conversar!
-          </p>
           <Link
             to="/contact"
             className="inline-flex items-center gap-2 px-8 py-3.5 bg-white text-primary-600 rounded-lg font-semibold hover:bg-primary-50 transition-colors"
           >
-            Entrar em Contato
+            Entre em contato agora mesmo
             <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
             </svg>

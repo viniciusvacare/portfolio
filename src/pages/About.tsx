@@ -18,7 +18,7 @@ export default function About() {
             <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
               {profile.bio}
             </p>
-            <div className="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400">
+            <div className="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-8">
               <span className="flex items-center gap-1.5">
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
@@ -33,6 +33,18 @@ export default function About() {
                 {profile.email}
               </span>
             </div>
+
+            <a
+              href="/resume/curriculo.pdf"
+              download="Curriculo_Vinicius_Vacare.pdf"
+              className="inline-flex items-center gap-2 px-5 py-2.5 bg-primary-600 hover:bg-primary-700 text-white rounded-lg font-medium transition-colors shadow-sm hover:shadow-md"
+              aria-label="Baixar currículo em PDF"
+            >
+              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
+              </svg>
+              Baixar Currículo (PDF)
+            </a>
           </div>
         </div>
       </section>

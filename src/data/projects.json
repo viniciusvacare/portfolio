@@ -30,7 +30,7 @@
       "image": "/images/projects/weather.jpg",
       "github": "https://github.com/seuusuario/weather",
       "demo": null,
-      "featured": false,
+      "featured": true,
       "date": "2023-09"
     }
   ]

@@ -36,13 +36,3 @@ export function getExperience(): ExperienceData {
   return experienceData as ExperienceData;
 }
 
-export function getGitHubUsername(): string {
-  const profile = getProfile();
-  const url = profile.links.github;
-  return url.replace(/\/$/, '').split('/').pop() || '';
-}
-
-export function getFeaturedRepoNames(): string[] {
-  const profile = getProfile();
-  return profile.featuredRepos || [];
-}

@@ -25,14 +25,6 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           </span>
         </div>
         <div className="absolute top-3 right-3 flex items-center gap-1.5">
-          {project.stars != null && project.stars > 0 && (
-            <span className="inline-flex items-center gap-1 bg-gray-900/70 text-white text-xs font-medium px-2 py-1 rounded-full backdrop-blur-sm">
-              <svg className="w-3.5 h-3.5 text-amber-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-              </svg>
-              {project.stars}
-            </span>
-          )}
           {project.featured && (
             <span className="bg-accent-500 text-white text-xs font-semibold px-2.5 py-1 rounded-full">
               Destaque
@@ -64,12 +56,6 @@ export default function ProjectCard({ project }: ProjectCardProps) {
 
         {/* Links & Meta */}
         <div className="flex items-center gap-3 pt-4 border-t border-gray-100 dark:border-gray-700">
-          {project.language && (
-            <span className="inline-flex items-center gap-1.5 text-xs text-gray-500 dark:text-gray-400 mr-auto">
-              <span className="w-2.5 h-2.5 rounded-full bg-primary-500" aria-hidden="true" />
-              {project.language}
-            </span>
-          )}
           <a
             href={project.github}
             target="_blank"

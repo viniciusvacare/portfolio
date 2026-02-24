@@ -9,8 +9,9 @@ export default function Contact() {
         <div className="max-w-2xl mx-auto text-center mb-12">
           <h1 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">Contato</h1>
           <p className="text-lg text-gray-500 dark:text-gray-400">
-            Tem um projeto em mente ou quer bater um papo? Entre em contato
-            através de qualquer um dos canais abaixo.
+            Tem um projeto em mente ou quer bater um papo?
+            <br />
+            Entre em contato através de qualquer um dos canais abaixo.
           </p>
         </div>
 

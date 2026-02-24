@@ -46,6 +46,17 @@ export default function Header() {
           </ul>
 
           <div className="flex items-center gap-2">
+            <a
+              href="/resume/curriculo.pdf"
+              download="Curriculo_Vinicius_Vacare.pdf"
+              className="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium text-primary-600 dark:text-primary-400 border border-primary-300 dark:border-primary-700 rounded-lg hover:bg-primary-50 dark:hover:bg-primary-900/30 transition-colors"
+              aria-label="Baixar currículo em PDF"
+            >
+              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
+              </svg>
+              Currículo
+            </a>
             <ThemeToggle />
 
             {/* Mobile Menu Button */}
@@ -85,6 +96,19 @@ export default function Header() {
                 </Link>
               </li>
             ))}
+            <li role="menuitem">
+              <a
+                href="/resume/curriculo.pdf"
+                download="Curriculo_Vinicius_Vacare.pdf"
+                className="flex items-center gap-2 px-3 py-2 rounded-md text-sm font-medium text-primary-600 dark:text-primary-400 hover:bg-primary-50 dark:hover:bg-primary-900/30 transition-colors"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
+                </svg>
+                Baixar Currículo
+              </a>
+            </li>
           </ul>
         )}
       </nav>

@@ -11,7 +11,6 @@ export interface Profile {
     portfolio: string;
   };
   avatar: string;
-  featuredRepos?: string[];
 }
 
 export interface Language {
@@ -41,25 +40,6 @@ export interface Project {
   demo: string | null;
   featured: boolean;
   date: string;
-  stars?: number;
-  language?: string;
-}
-
-export type ProjectSource = 'local' | 'github';
-
-export interface GitHubRepo {
-  id: number;
-  name: string;
-  full_name: string;
-  description: string | null;
-  html_url: string;
-  homepage: string | null;
-  language: string | null;
-  stargazers_count: number;
-  topics: string[];
-  fork: boolean;
-  pushed_at: string;
-  created_at: string;
 }
 
 export interface ProjectsData {
